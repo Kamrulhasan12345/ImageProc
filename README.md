@@ -98,14 +98,13 @@ Open docs:
 
 ## API Overview
 
-| Method | Endpoint                      | Description                                    |
-| ------ | ----------------------------- | ---------------------------------------------- |
-| GET    | `/health`                     | Liveness check.                                |
-| POST   | `/transform`                  | Apply custom operation pipeline to one image.  |
-| POST   | `/transform/batch`            | Apply the same pipeline to multiple images.    |
-| POST   | `/preset/{preset_name}`       | Apply named preset to one image.               |
-| POST   | `/preset/batch/{preset_name}` | Apply named preset to multiple images.         |
-| POST   | `/test-upload`                | Debug endpoint that echoes uploaded filenames. |
+| Method | Endpoint                      | Description                                   |
+| ------ | ----------------------------- | --------------------------------------------- |
+| GET    | `/health`                     | Liveness check.                               |
+| POST   | `/transform`                  | Apply custom operation pipeline to one image. |
+| POST   | `/transform/batch`            | Apply the same pipeline to multiple images.   |
+| POST   | `/preset/{preset_name}`       | Apply named preset to one image.              |
+| POST   | `/preset/batch/{preset_name}` | Apply named preset to multiple images.        |
 
 ## Request and Response Contracts
 

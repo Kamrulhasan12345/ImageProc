@@ -92,12 +92,6 @@ async def transform(
 		logger.warning("Transform request failed: %s", exc)
 		raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
 
-
-@router.post("/test-upload")
-async def create_upload_files(files: List[UploadFile]):
-    return {"filenames": [file.filename for file in files]}
-
-
 @router.post("/transform/batch", response_model=list[TransformResponse])
 async def batch_transform(
   files: list[UploadFile] = File(..., description="List of source image files"),
