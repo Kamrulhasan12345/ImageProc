@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Outputs and uploads
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.webp
+
+uploads/*.png
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.webp
