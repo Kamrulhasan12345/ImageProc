@@ -1,6 +1,6 @@
 [project]
 name = "imageproc"
-version = "0.1.0"
+version = "1.0.0"
 description = "Modular image processing API using FastAPI and OpenCV"
 readme = "README.md"
 requires-python = ">=3.13"
